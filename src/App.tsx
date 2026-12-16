@@ -418,6 +418,7 @@ export default function App() {
   }
 
   async function exportPack() {
+    if (!settings) return;
     setPackBusy(true);
     try {
       const result = await api.exportModpack(settings.gameDir, null, packName, selected || "", loader);
