@@ -1,0 +1,13 @@
+pub mod mojang;
+pub mod java;
+pub mod launcher;
+pub mod diagnostics;
+pub mod modrinth;
+pub mod curseforge;
+pub mod installer;
+pub mod fabric;
+pub mod quilt;
+pub mod forge;
+pub mod auth;
+pub mod ely;
+pub mod modpack;
