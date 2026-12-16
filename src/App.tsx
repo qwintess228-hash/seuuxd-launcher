@@ -190,6 +190,7 @@ export default function App() {
   const [skinOk, setSkinOk] = useState(true);
   const [accounts, setAccounts] = useState<MsAccount[]>([]);
   const [activeAccountId, setActiveAccountId] = useState<string | null>(null);
+  const activeAccount = accounts.find(a => a.id === activeAccountId) ?? null;
   const [device, setDevice] = useState<DeviceCode | null>(null);
   const [msBusy, setMsBusy] = useState(false);
   const [elyAccounts, setElyAccounts] = useState<ElyAccount[]>([]);
